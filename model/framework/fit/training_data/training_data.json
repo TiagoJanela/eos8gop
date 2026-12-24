@@ -43,7 +43,7 @@
       "negatives": "measured",
       "training_subset": "superset",
       "data_match": "close",
-      "reason_code": "not_yet_stored",
+      "reason_code": "public_dataset",
       "reason": "Public 153 MB Zenodo file, recorded as a pointer. PCBA supplies the bioassay tasks of the multi-task objective; the paper's ablation shows it is essential for downstream performance. Molecules in a Polaris or MoleculeACE test split were moved to validation (Monroe code).",
       "dataset_url": "https://zenodo.org/records/8024997/files/pcba_1328.zip",
       "data_license": "CC-BY-NC-SA-4.0",
